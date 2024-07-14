@@ -47,7 +47,7 @@ The max-inv-pages determines the number of pages of inventories for putting the 
 
 # DropPartyFiesta Options (Premium)
 
-The following options are presented in the config file but are only available in the premium version ([**DropPartyFiesta](https://www.spigotmc.org/resources/droppartyfiesta.113746/)). For their usage, you may refer to the [**premium wiki**](https://github.com/tjtanjin/DropPartyFiesta/wiki).
+The following options are presented in the config file but are only available in the premium version ([**DropPartyFiesta**](https://www.spigotmc.org/resources/droppartyfiesta.113746/)). For their usage, you may refer to the [**premium wiki**](https://github.com/tjtanjin/DropPartyFiesta/wiki).
 ```
 mob-drop-enabled: true
 chat-drop-enabled: true
@@ -122,7 +122,7 @@ The entire section on the left shows the 14 available options on this lite versi
 
 # Hex Color Codes
 The plugin also supports hex color codes in messages. An example usage for red (#ff0000) color in the reload message is as shown below:
-- '#ff0000DropPartyFiesta has been reloaded!'
+- '#ff0000DropParty has been reloaded!'
 
 Note that since `#` is now identified as a special character for hex color code, you will need to escape it with `\#` if you want to use `#` in your string without it being interpreted as a color code.
 
