@@ -88,7 +88,7 @@ The plugin comes with the following permissions and their associated commands/ac
   - Command: /dp list
   - Description: lists all parties
 
-- `dpfiesta.setdisplayname`
+- `dp.setdisplayname`
   - Command: /dp setdisplayname <party> <display name>
   - Description: sets the display name of a party
 
