@@ -4,7 +4,7 @@
   <img width=300 src="https://i.imgur.com/IY2eUJx.png" />
 </p>
 
-**DropParty** is a simple plugin for adding a touch of fun to your server in the form of drop parties. This is the lite version of [**DropPartyFiesta**](https://www.spigotmc.org/resources/droppartyfiesta.113746/), and thus contains a subset of the premium features. With the lite version, you can host **2 types** of drop parties (**premium version contains 5**):
+[**DropParty**](https://www.spigotmc.org/resources/dropparty.118050/) is a simple plugin for adding a touch of fun to your server in the form of drop parties. This is the lite version of [**DropPartyFiesta**](https://www.spigotmc.org/resources/droppartyfiesta.113746/), and thus contains a subset of the premium features. With the lite version, you can host **2 types** of drop parties (**premium version contains 5**):
 - Throw drop party in chat (players click on a message for items)
 - Throw drop party into inventories (items drop into online player inventories)
 
